@@ -1,0 +1,80 @@
+            body{
+                font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                background:linear-gradient(30deg,#dce1e1f4,#818886,#adb8be);
+                color: black;
+                text-align: right;
+                direction: rtl;
+            }
+            header{
+                background:linear-gradient(35deg,#064232,#064242);
+                
+                border-radius: 30px;
+                padding: 35px;
+                text-align: center;
+                margin: 14px;
+                animation: changeColor 8s infinite;
+
+            }
+            @keyframes changeColor{
+                0% {color:blueviolet;}
+                30% {color: blue;}
+                50% {color: aqua;}
+                70% {color: brown;}
+                100% {color: deepskyblue;}
+            }
+            ::content{
+                max-width: 800px;
+                padding: 40px;
+                margin: 15px;
+                text-align: right;
+                background-color: rgb(10, 127, 147);
+                border-radius: 35px;
+            }
+            Ul {
+            Padding-right: 60px;
+            List-style-position: inside;
+        }
+
+        Form {
+            Margin-right: 15px;
+        }
+
+        Label {
+            Display: block;
+            Margin: 10px 0;
+        }
+
+        Input, textarea {
+            background-color: #b5b7b8;
+            Margin: 5px 0;
+            Padding: 8px;
+            Width: 95%;
+            Text-align: right;
+        }
+
+        Img {
+            Display: block;
+            Margin: 15px auto;
+            Max-width: 100%;
+        }
+        .nav {
+            Background-color: #064232;
+            Padding: 30px;
+            Text-align: right; 
+            border-radius: 35px;
+        }
+        
+        .nav a {
+            Color: rgb(248, 3, 3);
+            Text-decoration: none;
+            Margin: 0 15px;
+            Float: right;
+        }
+
+        footer {
+            Text-align: center;
+            Padding: 20px; 
+            Background-color: #333;
+            Color: white;
+        }
+            

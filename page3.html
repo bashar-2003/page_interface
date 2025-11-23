@@ -1,0 +1,293 @@
+<html dir="rtl">
+    <head>
+        <title>page3</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="page3.css">
+        <style>
+            body{
+                font-family: comic sans ms;
+                text-align: right;
+                height: 100vh;
+                margin: 0;
+                animation:bgColor 8s infinite alternate;
+                zoom: 50%;
+                
+            }
+          
+            header{
+                background: #2196f3;
+                color: white;
+                padding: 20px;
+                text-align: center;
+                font-size: 22px;
+                background: linear-gradient(270deg,#ff0057,#ff9800,#2196f3,#4caf50);
+                background-size: 800% 800%;
+                animation: changeColors 10s ease infinite;
+            }
+            @keyframes changeClolrs{
+                0%{background-position: 0% 50%;}
+                50%{background-position: 50% 100%;}
+                100%{background-position: 50% 0%;}
+            }
+
+
+            @keyframes bgColor{
+                0% {background-color: antiquewhite;}
+                25% {background-color: aliceblue;}
+                50% {background-color: aqua;}
+                75% {background-color: azure;}
+                100% {background-color: aquamarine;}
+                
+            }
+
+            
+
+            body p{
+                font-size: 40px;
+                
+                color: black;
+                padding: 2px;
+            }
+            footer{
+                background-color: cadetblue;
+                color: black;
+                padding: 2px;
+                text-align: center;
+                border-radius: 30px;
+            }
+
+
+    section {
+        background-color: #2196f3;
+        display: block;
+        grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+        gap:20px;
+      padding: 30px 25px;
+      max-width: 2800px;
+      margin: auto;
+    }
+
+    .services {
+      background-color: antiquewhite;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(228px, 1fr));
+      gap: 40px;
+      border-bottom: 45px;
+      border-radius: 20px;
+      width: 100%;
+    }
+    .service {
+      background-color: antiquewhite;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 30px 20px rgba(32, 131, 185, 0.669);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border-radius: 35px;
+    }
+    .service:hover {
+      transform: scale(1.05);
+      box-shadow: 0 13px 34px rgba(2, 74, 48, 0.699);
+      transform: translateY(-5px);
+    }
+    .service h3 {
+      text-align: center;
+      color: #083246f4;
+      font-size: 1.5em;
+    }
+    .service img {
+      width: 100%;
+      border-radius: 20px;
+      height: 130px;
+      
+      object-fit: cover;
+      margin-top: 15px;
+    }
+    .like-btn{
+        margin-top: 10px;
+        padding: 15px 20px;
+        border: none;
+        border-radius: 14px;
+        background: #e91e63;
+        color: #fff;
+        cursor: pointer;
+        font-size: 18px;
+        transition: 0.3s;
+    }
+    .like-btn.liked{
+        background: #4caf50;
+    }
+    .like-btn:hover{
+        background:#c2185b;
+    }
+    .likes-count{
+        display: inline-block;
+        margin-top:8px ;
+        font-size: 20px;
+        color:#333;
+    }
+    h1{ 
+        font-size: 60px;
+        text-align: center;
+        animation:changeColor 8s
+        infinite;
+        
+    }
+    @keyframes changeColor{
+        0% {color:red;}
+        25% {color:green;}
+        50% {color:blue;}
+        75% {color:bisque;}
+        85% {color:aquamarine;}
+        100% {color:aqua;}
+    }
+    h4{
+        
+            font-size: 70px;
+            color: black;
+            position: relative;
+            animation: moveDownUp 3s infinite alternate ease-in-out;
+        }
+        @keyframes moveDownUp{
+            0%{top: -5px;}
+            50%{top:30px;}
+            100%{top:-5px;}
+        }
+    
+ 
+
+    h2{
+        
+        font-size: 60px;
+        text-align: center;
+        animation:changeColor 4s
+        infinite;
+    }
+    @keyframes changeColor{
+        5% {color:rgb(156, 11, 108);}
+        25% {color:green;}
+        50% {color:rgb(12, 12, 160);}
+        75% {color:rgb(43, 9, 121);}
+        85% {color:rgb(27, 113, 84);}
+        100% {color:rgb(2, 16, 16);}
+    }
+        </style>
+       
+    </head>
+    <body>
+        <header id="pageHeader">
+            <h4>اسعارنا</h4>
+        </header>
+        <center>
+        <h1>الاسعار للتصميم والطباعة</h1> <h2>التصميم</h2>
+    </center>
+        <br>
+        <section>
+        <div class="services" data-id="logo">
+            <div class="service"><h3>تصميم شعارات (3500)</h3><br><img src="98f5e6f51c2dfef20c08bb7e979dd99a.jpg" alt="صورة تصميم شعارات">
+            <button class="like-btn" onclick="toggleLike(this)">اعجاب</button>
+<span class="likes-count">0 اعجاب</span></div> 
+            <div class="service"><h3>تصميم هوية بصرية(السعر)</h3> <br><img src="98f5e6f51c2dfef20c08bb7e979dd99a.jpg"  alt="صورة تصميم هوية بصرية">
+            <button class="like-btn" onclick="toggleLike(this)">اعجاب</button>
+<span class="likes-count">0 اعجاب</span></div> 
+            <div class="service"><h3>تصميم سوشل ميديا(السعر)</h3> <br><img src="98f5e6f51c2dfef20c08bb7e979dd99a.jpg"  alt="صورة">
+            <button class="like-btn" onclick="toggleLike(this)">اعجاب</button>
+<span class="likes-count">0 اعجاب</span></div> 
+            <div class="service"><h3>تصميم لوحات (السعر)</h3><br><img src="98f5e6f51c2dfef20c08bb7e979dd99a.jpg"  alt="صورة">
+            <button class="like-btn" onclick="toggleLike(this)">اعجاب</button>
+<span class="likes-count">0 اعجاب</span></div> 
+            <div class="service"><h3>تصميم دعوات (السعر)</h3><br><img src="98f5e6f51c2dfef20c08bb7e979dd99a.jpg" alt="صورة">
+            <button class="like-btn" onclick="toggleLike(this)">اعجاب</button>
+<span class="likes-count">0 اعجاب</span></div> 
+            <div class="service"><h3>تصميم فواتير (السعر)</h3><br><img src="98f5e6f51c2dfef20c08bb7e979dd99a.jpg" alt="صورة">
+            <button class="like-btn" onclick="toggleLike(this)">اعجاب</button>
+<span class="likes-count">0 اعجاب</span></div> 
+            <div class="service"><h3>تصميم كروت (السعر)</h3><br> <img src="98f5e6f51c2dfef20c08bb7e979dd99a.jpg"  alt="صورة">
+            <button class="like-btn" onclick="toggleLike(this)">اعجاب</button>
+<span class="likes-count">0 اعجاب</span></div> 
+            <div class="service"><h3>تصميم تهنئة اعراس (السعر)</h3><br><img src="98f5e6f51c2dfef20c08bb7e979dd99a.jpg"  alt="صورة">
+            <button class="like-btn" onclick="toggleLike(this)">اعجاب</button>
+<span class="likes-count">0 اعجاب</span></div> 
+            <div class="service"><h3>تصميم ثريدي (السعر)</h3><br><img src="98f5e6f51c2dfef20c08bb7e979dd99a.jpg"  alt="صورة">
+            <button class="like-btn" onclick="toggleLike(this)">اعجاب</button>
+<span class="likes-count">0 اعجاب</span></div> 
+            <div class="service"><h3>دارءه صفحات خلية اول خصية (السعر)</h3><br><img src="98f5e6f51c2dfef20c08bb7e979dd99a.jpg"  alt="صورة">
+            <button class="like-btn" onclick="toggleLike(this)">اعجاب</button>
+<span class="likes-count">0 اعجاب</span></div> 
+        </div>
+        </section>
+    <br>
+
+     <h2>الطباعة</h2>
+        <section>
+            <div class="services" data-id="brochure">
+            <div class="service"><h3>طباعة لوحات بنر مع صورة الكل (السعر)</h3><br><img src="98f5e6f51c2dfef20c08bb7e979dd99a.jpg"  alt="صورة"><button class="like-btn" onclick="toggleLike(this)">اعجاب</button>
+        <span class="likes-count">0 اعجاب</span></div> 
+            <div class="service"><h3>طباعة لوحات فلكس (السعر)</h3><br><img src="98f5e6f51c2dfef20c08bb7e979dd99a.jpg"  alt="صورة">
+                <button class="like-btn" onclick="toggleLike(this)">اعجاب</button>
+<span class="likes-count">0 اعجاب</span></div> 
+            <div class="service"><h3>طباعة لاصق سيارات (السعر)</h3><br><img src="98f5e6f51c2dfef20c08bb7e979dd99a.jpg"  alt="صورة">
+                <button class="like-btn" onclick="toggleLike(this)">اعجاب</button>
+<span class="likes-count">0 اعجاب</span></div> 
+            <div class="service"><h3>طباعة فواتير (السعر)</h3><br><img src="98f5e6f51c2dfef20c08bb7e979dd99a.jpg"  alt="صورة">
+                <button class="like-btn" onclick="toggleLike(this)">اعجاب</button>
+<span class="likes-count">0 اعجاب</span></div> 
+            <div class="service"><h3>طباعة اكياس حرارية (السعر)</h3><br><img src="98f5e6f51c2dfef20c08bb7e979dd99a.jpg"  alt="صورة">
+                <button class="like-btn" onclick="toggleLike(this)">اعجاب</button>
+<span class="likes-count">0 اعجاب</span></div> 
+            <div class="service"><h3>طباعة فنايل واكواب (السعر)</h3><br><img src="98f5e6f51c2dfef20c08bb7e979dd99a.jpg"  alt="صورة">
+                <button class="like-btn" onclick="toggleLike(this)">اعجاب</button>
+<span class="likes-count">0 اعجاب</span></div> 
+            <div class="service"><h3>طباعة ختومات (السعر)</h3><br><img src="98f5e6f51c2dfef20c08bb7e979dd99a.jpg"  alt="صورة">
+                <button class="like-btn" onclick="toggleLike(this)">اعجاب</button>
+<span class="likes-count">0 اعجاب</span></div> 
+            <div class="service"><h3>طباعة لاصق ابيض (السعر)</h3><br><img src="98f5e6f51c2dfef20c08bb7e979dd99a.jpg"  alt="صورة">
+                <button class="like-btn" onclick="toggleLike(this)">اعجاب</button>
+<span class="likes-count">0 اعجاب</span></div> 
+        </div>
+        </section>
+        <script>
+            let likesData=JSON.parse(localStorage.getItem("likesData"))||{};
+
+            document.querySelectorAll(".services").forEach(service=>
+                {
+                    let id=ser
+                }
+
+            )
+            function toggleLike(btn){
+                let countSpan=btn.nextElementSibling;
+                let count=parseInt(countSpan.innerText);
+
+            
+            if(btn.classList.contains("liked")){
+                count--;
+                btn.classList.remove("liked");
+                btn.innerText="اعجاب";
+            }
+            else{
+                count++;
+                btn.classList.add("liked");
+                btn.innerText="تم الاعجاب";
+            }
+            countSpan.innerText=count+"اعجاب";
+        }
+        </script>
+ 
+   
+        <br>
+        <center>
+        
+        <p><b>في القمة للدعاية والاعلان والطباعة </b>نؤمن ان نجاح عملائنا هو نجاحنا، ولذالك نحرص دائما على تقديم افضل الحلول الدعائية والاعلانية باعلى جودة وافضل الاسعار.</p>
+        <p>نحن هنا لنكون شركاءكم في كل خطوة نحو التميز زالابداع.</p>
+        </center>
+        <footer class="footer">
+        <h2 style="font-size: 35px;">تواصلو معنا الان، ودعونا نرتقي معا الى القمة</h2>
+        
+       <b><h3 style="font-size: 30px;">البريد الالكتروني</h3></b><b style="font-size: 30px;"><i>saive@gamil.com</i>
+        نتمني لكم يوماً جيداً</b>
+       <br>
+       <h5 style="font-size: 30px;">رقم الهاتف: => 776 703 262</h5>
+    </footer>
+   
+    </body>
+</html>
